@@ -35,7 +35,7 @@ dev = [
 
 # All dependencies required for CI and development, including running baseline tests.
 dev-required = [
-  "buf-bin==1.75.0",
+  "buf-bin==1.76.0",
   "fix-protobuf-imports==0.1.7",
   "license-header==0.0.1",
   "maturin==1.16.0",
@@ -44,8 +44,8 @@ dev-required = [
   "pytest==9.2.0",
   "pytest-benchmark==5.3.1",
   "ruff==0.17.6",
-  "tombi==1.11.3",
-  "ty==0.0.114",
+  "tombi==1.11.4",
+  "ty==0.0.115",
   "types-protobuf==6.32.1.20260221",
 ]
 
@@ -56,7 +56,7 @@ dev-required = [
 dev-optional = [
   "protobuf>=6.31.0",
 ]
-docs = ["mkdocstrings-python==2.0.11", "zensical==0.1.4"]
+docs = ["mkdocstrings-python==2.0.11", "zensical==0.1.5"]
 
 [build-system]
 requires = ["maturin>=1.12,<2.0"]
