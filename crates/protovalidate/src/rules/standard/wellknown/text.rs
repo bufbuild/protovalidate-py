@@ -42,7 +42,7 @@ pattern!(
     r"^\.[A-Za-z_][A-Za-z_0-9]*(\.[A-Za-z_][A-Za-z_0-9]*)*$"
 );
 // RFC 7230's token, with a leading colon allowed for HTTP/2 pseudo-headers.
-pattern!(HEADER_NAME_STRICT, r"^:?[0-9a-zA-Z!#$%&'*+-.^_|~\x60]+$");
+pattern!(HEADER_NAME_STRICT, r"^:?[0-9a-zA-Z!#$%&'*+.^_|~\x60-]+$");
 pattern!(HEADER_NAME_LOOSE, r"^[^\x00\x0A\x0D]+$");
 // Everything but the control characters other than tab.
 pattern!(HEADER_VALUE_STRICT, r"^[^\x00-\x08\x0A-\x1F\x7F]*$");
@@ -125,6 +125,8 @@ mod tests {
         assert!(is_header_name("Content-Type", true));
         assert!(is_header_name(":authority", true));
         assert!(!is_header_name("Content Type", true));
+        assert!(!is_header_name("foo,bar", true));
+        assert!(is_header_name("a+b.c", true));
         assert!(is_header_name("Content Type", false));
         assert!(!is_header_name("Content\nType", false));
         assert!(!is_header_name("", true));
