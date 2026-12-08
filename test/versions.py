@@ -20,4 +20,4 @@ import os
 CEL_SPEC_VERSION = os.getenv("CEL_SPEC_VERSION", "v0.25.1")
 
 # Version of protovalidate this implementation targets.
-PROTOVALIDATE_VERSION = os.getenv("PROTOVALIDATE_VERSION", "v1.2.0")
+PROTOVALIDATE_VERSION = os.getenv("PROTOVALIDATE_VERSION", "v1.3.0")
