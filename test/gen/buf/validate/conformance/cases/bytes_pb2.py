@@ -29,7 +29,7 @@ _sym_db = _symbol_database.Default()
 from .....buf.validate import validate_pb2 as buf_dot_validate_dot_validate__pb2
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n*buf/validate/conformance/cases/bytes.proto\x12\x1e\x62uf.validate.conformance.cases\x1a\x1b\x62uf/validate/validate.proto\"\x1d\n\tBytesNone\x12\x10\n\x03val\x18\x01 \x01(\x0cR\x03val\"*\n\nBytesConst\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x05\n\x03\x66ooR\x03val\",\n\x07\x42ytesIn\x12!\n\x03val\x18\x01 \x01(\x0c\x42\x0f\xbaH\x0cz\nB\x03\x62\x61rB\x03\x62\x61zR\x03val\"1\n\nBytesNotIn\x12#\n\x03val\x18\x01 \x01(\x0c\x42\x11\xbaH\x0ez\x0cJ\x04\x66izzJ\x04\x62uzzR\x03val\"%\n\x08\x42ytesLen\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02h\x03R\x03val\"(\n\x0b\x42ytesMinLen\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02\x10\x03R\x03val\"(\n\x0b\x42ytesMaxLen\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02\x18\x05R\x03val\"-\n\x0e\x42ytesMinMaxLen\x12\x1b\n\x03val\x18\x01 \x01(\x0c\x42\t\xbaH\x06z\x04\x10\x03\x18\x05R\x03val\"2\n\x13\x42ytesEqualMinMaxLen\x12\x1b\n\x03val\x18\x01 \x01(\x0c\x42\t\xbaH\x06z\x04\x10\x05\x18\x05R\x03val\"7\n\x0c\x42ytesPattern\x12\'\n\x03val\x18\x01 \x01(\x0c\x42\x15\xbaH\x12z\x10\"\x0e^[\\x00-\\x7F]+$R\x03val\")\n\x0b\x42ytesPrefix\x12\x1a\n\x03val\x18\x01 \x01(\x0c\x42\x08\xbaH\x05z\x03*\x01\x99R\x03val\"-\n\rBytesContains\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x05:\x03\x62\x61rR\x03val\",\n\x0b\x42ytesSuffix\x12\x1d\n\x03val\x18\x01 \x01(\x0c\x42\x0b\xbaH\x08z\x06\x32\x04\x62uzzR\x03val\"$\n\x07\x42ytesIP\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02P\x01R\x03val\"\'\n\nBytesNotIP\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02P\x00R\x03val\"&\n\tBytesIPv4\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02X\x01R\x03val\")\n\x0c\x42ytesNotIPv4\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02X\x00R\x03val\"&\n\tBytesIPv6\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02`\x01R\x03val\")\n\x0c\x42ytesNotIPv6\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02`\x00R\x03val\"/\n\x0f\x42ytesIPv6Ignore\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x02`\x01\xd8\x01\x01R\x03val\"&\n\tBytesUUID\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02x\x01R\x03val\")\n\x0c\x42ytesNotUUID\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02x\x00R\x03val\"/\n\x0f\x42ytesUUIDIgnore\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x02x\x01\xd8\x01\x01R\x03val\"*\n\x0c\x42ytesExample\x12\x1a\n\x03val\x18\x01 \x01(\x0c\x42\x08\xbaH\x05z\x03r\x01\x99R\x03valB\xcc\x01\n\"com.buf.validate.conformance.casesB\nBytesProtoP\x01\xa2\x02\x04\x42VCC\xaa\x02\x1e\x42uf.Validate.Conformance.Cases\xca\x02\x1e\x42uf\\Validate\\Conformance\\Cases\xe2\x02*Buf\\Validate\\Conformance\\Cases\\GPBMetadata\xea\x02!Buf::Validate::Conformance::Casesb\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n*buf/validate/conformance/cases/bytes.proto\x12\x1e\x62uf.validate.conformance.cases\x1a\x1b\x62uf/validate/validate.proto\"\x1d\n\tBytesNone\x12\x10\n\x03val\x18\x01 \x01(\x0cR\x03val\"*\n\nBytesConst\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x05\n\x03\x66ooR\x03val\",\n\x07\x42ytesIn\x12!\n\x03val\x18\x01 \x01(\x0c\x42\x0f\xbaH\x0cz\nB\x03\x62\x61rB\x03\x62\x61zR\x03val\"1\n\nBytesNotIn\x12#\n\x03val\x18\x01 \x01(\x0c\x42\x11\xbaH\x0ez\x0cJ\x04\x66izzJ\x04\x62uzzR\x03val\"%\n\x08\x42ytesLen\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02h\x03R\x03val\"(\n\x0b\x42ytesMinLen\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02\x10\x03R\x03val\"(\n\x0b\x42ytesMaxLen\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02\x18\x05R\x03val\"-\n\x0e\x42ytesMinMaxLen\x12\x1b\n\x03val\x18\x01 \x01(\x0c\x42\t\xbaH\x06z\x04\x10\x03\x18\x05R\x03val\"2\n\x13\x42ytesEqualMinMaxLen\x12\x1b\n\x03val\x18\x01 \x01(\x0c\x42\t\xbaH\x06z\x04\x10\x05\x18\x05R\x03val\"7\n\x0c\x42ytesPattern\x12\'\n\x03val\x18\x01 \x01(\x0c\x42\x15\xbaH\x12z\x10\"\x0e^[\\x00-\\x7F]+$R\x03val\"5\n\x16\x42ytesPatternUnanchored\x12\x1b\n\x03val\x18\x01 \x01(\x0c\x42\t\xbaH\x06z\x04\"\x02\\SR\x03val\")\n\x0b\x42ytesPrefix\x12\x1a\n\x03val\x18\x01 \x01(\x0c\x42\x08\xbaH\x05z\x03*\x01\x99R\x03val\"-\n\rBytesContains\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x05:\x03\x62\x61rR\x03val\",\n\x0b\x42ytesSuffix\x12\x1d\n\x03val\x18\x01 \x01(\x0c\x42\x0b\xbaH\x08z\x06\x32\x04\x62uzzR\x03val\"$\n\x07\x42ytesIP\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02P\x01R\x03val\"\'\n\nBytesNotIP\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02P\x00R\x03val\"&\n\tBytesIPv4\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02X\x01R\x03val\")\n\x0c\x42ytesNotIPv4\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02X\x00R\x03val\"&\n\tBytesIPv6\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02`\x01R\x03val\")\n\x0c\x42ytesNotIPv6\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02`\x00R\x03val\"/\n\x0f\x42ytesIPv6Ignore\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x02`\x01\xd8\x01\x01R\x03val\"&\n\tBytesUUID\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02x\x01R\x03val\")\n\x0c\x42ytesNotUUID\x12\x19\n\x03val\x18\x01 \x01(\x0c\x42\x07\xbaH\x04z\x02x\x00R\x03val\"/\n\x0f\x42ytesUUIDIgnore\x12\x1c\n\x03val\x18\x01 \x01(\x0c\x42\n\xbaH\x07z\x02x\x01\xd8\x01\x01R\x03val\"*\n\x0c\x42ytesExample\x12\x1a\n\x03val\x18\x01 \x01(\x0c\x42\x08\xbaH\x05z\x03r\x01\x99R\x03valB\xcc\x01\n\"com.buf.validate.conformance.casesB\nBytesProtoP\x01\xa2\x02\x04\x42VCC\xaa\x02\x1e\x42uf.Validate.Conformance.Cases\xca\x02\x1e\x42uf\\Validate\\Conformance\\Cases\xe2\x02*Buf\\Validate\\Conformance\\Cases\\GPBMetadata\xea\x02!Buf::Validate::Conformance::Casesb\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
@@ -55,6 +55,8 @@ if not _descriptor._USE_C_DESCRIPTORS:
   _globals['_BYTESEQUALMINMAXLEN'].fields_by_name['val']._serialized_options = b'\272H\006z\004\020\005\030\005'
   _globals['_BYTESPATTERN'].fields_by_name['val']._loaded_options = None
   _globals['_BYTESPATTERN'].fields_by_name['val']._serialized_options = b'\272H\022z\020\"\016^[\\x00-\\x7F]+$'
+  _globals['_BYTESPATTERNUNANCHORED'].fields_by_name['val']._loaded_options = None
+  _globals['_BYTESPATTERNUNANCHORED'].fields_by_name['val']._serialized_options = b'\272H\006z\004\"\002\\S'
   _globals['_BYTESPREFIX'].fields_by_name['val']._loaded_options = None
   _globals['_BYTESPREFIX'].fields_by_name['val']._serialized_options = b'\272H\005z\003*\001\231'
   _globals['_BYTESCONTAINS'].fields_by_name['val']._loaded_options = None
@@ -103,32 +105,34 @@ if not _descriptor._USE_C_DESCRIPTORS:
   _globals['_BYTESEQUALMINMAXLEN']._serialized_end=499
   _globals['_BYTESPATTERN']._serialized_start=501
   _globals['_BYTESPATTERN']._serialized_end=556
-  _globals['_BYTESPREFIX']._serialized_start=558
-  _globals['_BYTESPREFIX']._serialized_end=599
-  _globals['_BYTESCONTAINS']._serialized_start=601
-  _globals['_BYTESCONTAINS']._serialized_end=646
-  _globals['_BYTESSUFFIX']._serialized_start=648
-  _globals['_BYTESSUFFIX']._serialized_end=692
-  _globals['_BYTESIP']._serialized_start=694
-  _globals['_BYTESIP']._serialized_end=730
-  _globals['_BYTESNOTIP']._serialized_start=732
-  _globals['_BYTESNOTIP']._serialized_end=771
-  _globals['_BYTESIPV4']._serialized_start=773
-  _globals['_BYTESIPV4']._serialized_end=811
-  _globals['_BYTESNOTIPV4']._serialized_start=813
-  _globals['_BYTESNOTIPV4']._serialized_end=854
-  _globals['_BYTESIPV6']._serialized_start=856
-  _globals['_BYTESIPV6']._serialized_end=894
-  _globals['_BYTESNOTIPV6']._serialized_start=896
-  _globals['_BYTESNOTIPV6']._serialized_end=937
-  _globals['_BYTESIPV6IGNORE']._serialized_start=939
-  _globals['_BYTESIPV6IGNORE']._serialized_end=986
-  _globals['_BYTESUUID']._serialized_start=988
-  _globals['_BYTESUUID']._serialized_end=1026
-  _globals['_BYTESNOTUUID']._serialized_start=1028
-  _globals['_BYTESNOTUUID']._serialized_end=1069
-  _globals['_BYTESUUIDIGNORE']._serialized_start=1071
-  _globals['_BYTESUUIDIGNORE']._serialized_end=1118
-  _globals['_BYTESEXAMPLE']._serialized_start=1120
-  _globals['_BYTESEXAMPLE']._serialized_end=1162
+  _globals['_BYTESPATTERNUNANCHORED']._serialized_start=558
+  _globals['_BYTESPATTERNUNANCHORED']._serialized_end=611
+  _globals['_BYTESPREFIX']._serialized_start=613
+  _globals['_BYTESPREFIX']._serialized_end=654
+  _globals['_BYTESCONTAINS']._serialized_start=656
+  _globals['_BYTESCONTAINS']._serialized_end=701
+  _globals['_BYTESSUFFIX']._serialized_start=703
+  _globals['_BYTESSUFFIX']._serialized_end=747
+  _globals['_BYTESIP']._serialized_start=749
+  _globals['_BYTESIP']._serialized_end=785
+  _globals['_BYTESNOTIP']._serialized_start=787
+  _globals['_BYTESNOTIP']._serialized_end=826
+  _globals['_BYTESIPV4']._serialized_start=828
+  _globals['_BYTESIPV4']._serialized_end=866
+  _globals['_BYTESNOTIPV4']._serialized_start=868
+  _globals['_BYTESNOTIPV4']._serialized_end=909
+  _globals['_BYTESIPV6']._serialized_start=911
+  _globals['_BYTESIPV6']._serialized_end=949
+  _globals['_BYTESNOTIPV6']._serialized_start=951
+  _globals['_BYTESNOTIPV6']._serialized_end=992
+  _globals['_BYTESIPV6IGNORE']._serialized_start=994
+  _globals['_BYTESIPV6IGNORE']._serialized_end=1041
+  _globals['_BYTESUUID']._serialized_start=1043
+  _globals['_BYTESUUID']._serialized_end=1081
+  _globals['_BYTESNOTUUID']._serialized_start=1083
+  _globals['_BYTESNOTUUID']._serialized_end=1124
+  _globals['_BYTESUUIDIGNORE']._serialized_start=1126
+  _globals['_BYTESUUIDIGNORE']._serialized_end=1173
+  _globals['_BYTESEXAMPLE']._serialized_start=1175
+  _globals['_BYTESEXAMPLE']._serialized_end=1217
 # @@protoc_insertion_point(module_scope)
